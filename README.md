@@ -18,7 +18,7 @@ This project is designed for learning purposes — to explore how Git works unde
 Clone the repository and navigate into it:
 
 ```bash
-git clone https://github.com/yourusername/minigit.git
+git clone https://github.com/Bahaatbb/MiniGit.git
 cd minigit
 ```
 
